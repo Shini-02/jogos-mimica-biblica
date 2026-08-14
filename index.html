@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>Mímica Bíblica</title>
+<meta name="theme-color" content="#3d1466" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🎭 Mímica Bíblica</h1>
+      <p class="subtitle">Cenas e momentos da Bíblia - sem falar!</p>
+    </header>
+
+    <main id="screen-start" class="screen">
+      <div class="card intro-card">
+        <p>Um jogador vê a cena sorteada e faz mímica para o time adivinhar.</p>
+        <ul class="rules">
+          <li>Sem falar, sem soletrar</li>
+          <li>3 minutos no total</li>
+          <li>Acertem 3 cenas diferentes para vencer</li>
+          <li>1 skip para pular uma cena</li>
+        </ul>
+      </div>
+      <button id="btn-start" class="btn btn-primary btn-lg">Começar</button>
+    </main>
+
+    <main id="screen-reveal" class="screen hidden">
+      <div class="hud">
+        <div id="progress" class="hud-item"></div>
+        <div id="hud-skip" class="hud-item">⏭️ 1</div>
+      </div>
+      <div class="card reveal-card" id="reveal-card">
+        <p class="hint">Mostre a tela só para quem vai mimicar</p>
+        <button id="btn-reveal" class="btn btn-secondary">👁️ Toque para revelar</button>
+        <h2 id="item-text" class="item-text hidden"></h2>
+      </div>
+
+      <div class="timer-wrap">
+        <div id="timer" class="timer">180</div>
+      </div>
+
+      <div class="actions hidden" id="actions">
+        <button id="btn-skip" class="btn btn-ghost">⏭️ Pular</button>
+        <button id="btn-correct" class="btn btn-success">✅ Acertou!</button>
+      </div>
+    </main>
+
+    <main id="screen-end" class="screen hidden">
+      <div class="card">
+        <h2 id="end-title">Fim de jogo 🎉</h2>
+        <p id="end-score" class="score"></p>
+      </div>
+      <button id="btn-restart" class="btn btn-primary btn-lg">Jogar de novo</button>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
